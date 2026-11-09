@@ -13,7 +13,7 @@ BLUETECH_MK_INCLUDED := 1
 
 TECH ?= generic
 
-TECH_ROOT      := $(abspath $(dir $(lastword $(MAKEFILE_LIST))))
+TECH_ROOT      := $(abspath $(dir $(lastword $(MAKEFILE_LIST))))/hdl/src
 TECH_DIR       := $(TECH_ROOT)/$(TECH)
 TECH_VENDOR    := $(firstword $(subst /, ,$(TECH)))
 TECH_LEVELS    := $(TECH) $(filter-out $(TECH),$(TECH_VENDOR))

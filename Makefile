@@ -7,9 +7,9 @@ TOP_MODULE=tech_test_top
 TESTBENCH_MODULE=testbench
 IGNORE_MODULES=testbench
 MAIN_MODULE=tech_test_top
-TESTBENCH_FILE=$(CURDIR)/test/testbench.bsv
-SRCDIR=$(CURDIR)/test
-TEST_DIR=$(CURDIR)/test
+TESTBENCH_FILE=$(CURDIR)/hdl/test/testbench.bsv
+SRCDIR=$(CURDIR)/hdl/test
+TEST_DIR=$(CURDIR)/hdl/test
 
 # Initialize
 -include .bsv_tools
@@ -38,9 +38,9 @@ include $(BSV_TOOLS)/scripts/rules.mk
 YOSYS    ?= yosys
 BSC_VLIB ?= $(abspath $(dir $(shell which bsc))/../lib/Verilog)
 
-# vendor cell models bundled with yosys, ASIC technologies use port stubs from test/cells
-# port stubs of ASIC cells, test/cells/<TECH with / replaced by _>.v
-TEST_CELLS := $(CURDIR)/test/cells/$(subst /,_,$(TECH)).v
+# vendor cell models bundled with yosys, ASIC technologies use port stubs from hdl/test/cells
+# port stubs of ASIC cells, hdl/test/cells/<TECH with / replaced by _>.v
+TEST_CELLS := $(CURDIR)/hdl/test/cells/$(subst /,_,$(TECH)).v
 # looked up by TECH with / replaced by _, then by vendor
 YOSYS_LIB_xilinx       := read_verilog -lib +/xilinx/cells_sim.v +/xilinx/cells_xtra.v;
 YOSYS_LIB_lattice_ecp5 := read_verilog -lib +/ecp5/cells_sim.v +/ecp5/cells_bb.v;
