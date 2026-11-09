@@ -1,0 +1,54 @@
+# BSVTools project for the tech library itself.
+#   make sim                       bluesim testbench (generic cells)
+#   make compile_top TECH=xilinx SIM_TYPE=VERILOG
+#   make check TECH=<tech>         elaborate the cell top to Verilog and check ports/hierarchy with yosys
+#   make check_all                 check every technology
+TOP_MODULE=tech_test_top
+TESTBENCH_MODULE=testbench
+IGNORE_MODULES=testbench
+MAIN_MODULE=tech_test_top
+TESTBENCH_FILE=$(CURDIR)/test/testbench.bsv
+SRCDIR=$(CURDIR)/test
+TEST_DIR=$(CURDIR)/test
+
+# Initialize
+-include .bsv_tools
+ifndef BSV_TOOLS
+$(error BSV_TOOLS is not set (Check .bsv_tools or specify it through the command line))
+endif
+VIVADO_ADD_PARAMS := ''
+CONSTRAINT_FILES := ''
+EXTRA_BSV_LIBS:=
+EXTRA_LIBRARIES:=
+RUN_FLAGS:=
+
+PROJECT_NAME=tech_cells
+
+TECH ?= generic
+BUILDDIR ?= build/$(TECH)
+
+EXTRA_FLAGS=-show-schedule -keep-fires -D "BSV_TIMESCALE=1ns/1ps"
+CXX_NO_OPT := 1
+
+include $(CURDIR)/tech.mk
+
+$(shell mkdir -p $(BUILDDIR))
+include $(BSV_TOOLS)/scripts/rules.mk
+
+YOSYS    ?= yosys
+BSC_VLIB ?= $(abspath $(dir $(shell which bsc))/../lib/Verilog)
+
+# vendor cell models bundled with yosys, ASIC technologies use port stubs from test/cells
+YOSYS_LIB_xilinx  := read_verilog -lib +/xilinx/cells_sim.v +/xilinx/cells_xtra.v;
+YOSYS_LIB_lattice := read_verilog -lib +/ecp5/cells_sim.v +/ecp5/cells_bb.v;
+YOSYS_LIB = $(YOSYS_LIB_$(TECH)) $(if $(wildcard $(CURDIR)/test/cells/$(TECH).v),read_verilog -lib $(CURDIR)/test/cells/$(TECH).v;)
+
+.PHONY: check check_all
+check:
+	$(MAKE) --no-print-directory compile_top SIM_TYPE=VERILOG TECH=$(TECH)
+	python3 script/prepare_rtl.py $(BUILDDIR)/verilog/$(TOP_MODULE).v $(BUILDDIR)/yosys/$(TOP_MODULE).v
+	$(YOSYS) -Q -T -p '$(YOSYS_LIB) read_verilog -DBSV_NO_INITIAL_BLOCKS $(BUILDDIR)/yosys/$(TOP_MODULE).v; hierarchy -check -top $(TOP_MODULE) -libdir $(CURDIR)/common/rtl -libdir $(BSC_VLIB); check -assert' > $(BUILDDIR)/check.log
+	@echo "PASS: $(TECH) cells elaborate and match their primitive ports"
+
+check_all:
+	@set -e; for t in $(TECH_AVAILABLE); do $(MAKE) --no-print-directory check TECH=$$t; done
