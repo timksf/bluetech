@@ -8,6 +8,7 @@ vendor primitives per FPGA family.
 ```
 BlueTech.mk                                  makefile include for BSVTools projects
 BlueXilinx.mk                                BlueTech.mk with TECH ?= xilinx/series7
+BlueLattice.mk                               BlueTech.mk with TECH ?= lattice/ecp5
 hdl/src/common/                              TechCells, CellIfc, ClockWires, DiffClockAdapter
 hdl/src/common/rtl/                          Verilog for generic oddr/iddr and the clock/reset wires
 hdl/src/generic/                             behavioural implementation of every cell, TechInfo
