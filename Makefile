@@ -48,7 +48,7 @@ YOSYS_LIB = $(or $(YOSYS_LIB_$(subst /,_,$(TECH))),$(YOSYS_LIB_$(TECH_VENDOR))) 
 check:
 	$(MAKE) --no-print-directory compile_top SIM_TYPE=VERILOG TECH=$(TECH)
 	python3 script/prepare_rtl.py $(BUILDDIR)/verilog/$(TOP_MODULE).v $(BUILDDIR)/yosys/$(TOP_MODULE).v
-	$(YOSYS) -Q -T -p '$(YOSYS_LIB) read_verilog -DBSV_NO_INITIAL_BLOCKS $(BUILDDIR)/yosys/$(TOP_MODULE).v; hierarchy -check -top $(TOP_MODULE) -libdir $(CURDIR)/common/rtl -libdir $(BSC_VLIB); check -assert' > $(BUILDDIR)/check.log
+	$(YOSYS) -Q -T -p '$(YOSYS_LIB) read_verilog -DBSV_NO_INITIAL_BLOCKS $(BUILDDIR)/yosys/$(TOP_MODULE).v; hierarchy -check -top $(TOP_MODULE) $(foreach d,$(VERILOGDIR_EXTRAS),-libdir $(d)) -libdir $(BSC_VLIB); check -assert' > $(BUILDDIR)/check.log
 	@echo "PASS: $(TECH) cells elaborate and match their primitive ports"
 
 check_all:
