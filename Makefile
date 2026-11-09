@@ -1,6 +1,6 @@
 # BSVTools project for the tech library itself.
 #   make sim                       bluesim testbench (generic cells)
-#   make compile_top TECH=xilinx SIM_TYPE=VERILOG
+#   make compile_top TECH=xilinx/series7 SIM_TYPE=VERILOG
 #   make check TECH=<tech>         elaborate the cell top to Verilog and check ports/hierarchy with yosys
 #   make check_all                 check every technology
 TOP_MODULE=tech_test_top
@@ -30,7 +30,7 @@ BUILDDIR ?= build/$(TECH)
 EXTRA_FLAGS=-show-schedule -keep-fires -D "BSV_TIMESCALE=1ns/1ps"
 CXX_NO_OPT := 1
 
-include $(CURDIR)/tech.mk
+include $(CURDIR)/BlueTech.mk
 
 $(shell mkdir -p $(BUILDDIR))
 include $(BSV_TOOLS)/scripts/rules.mk
@@ -39,9 +39,10 @@ YOSYS    ?= yosys
 BSC_VLIB ?= $(abspath $(dir $(shell which bsc))/../lib/Verilog)
 
 # vendor cell models bundled with yosys, ASIC technologies use port stubs from test/cells
-YOSYS_LIB_xilinx  := read_verilog -lib +/xilinx/cells_sim.v +/xilinx/cells_xtra.v;
-YOSYS_LIB_lattice := read_verilog -lib +/ecp5/cells_sim.v +/ecp5/cells_bb.v;
-YOSYS_LIB = $(YOSYS_LIB_$(TECH)) $(if $(wildcard $(CURDIR)/test/cells/$(TECH).v),read_verilog -lib $(CURDIR)/test/cells/$(TECH).v;)
+# looked up by TECH with / replaced by _, then by vendor
+YOSYS_LIB_xilinx       := read_verilog -lib +/xilinx/cells_sim.v +/xilinx/cells_xtra.v;
+YOSYS_LIB_lattice_ecp5 := read_verilog -lib +/ecp5/cells_sim.v +/ecp5/cells_bb.v;
+YOSYS_LIB = $(or $(YOSYS_LIB_$(subst /,_,$(TECH))),$(YOSYS_LIB_$(TECH_VENDOR))) $(if $(wildcard $(CURDIR)/test/cells/$(TECH).v),read_verilog -lib $(CURDIR)/test/cells/$(TECH).v;)
 
 .PHONY: check check_all
 check:
