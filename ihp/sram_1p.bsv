@@ -2,7 +2,7 @@ package sram_1p;
 
 import BRAMCore :: *;
 
-//IHP sg13g2_sram macros through ihp_sg13g2/rtl/sram_1p_ihp.v
+//IHP SRAM macros through ihp/rtl/sram_1p_ihp.v, sg13cmos5l uses the sg13g2_sram macros
 //sizes (words x bits): 64x64, 256x8, 256x16, 256x32, 256x48, 256x64, 512x8, 512x16, 512x32, 512x64, 1024x8, 1024x16, 1024x32, 1024x64, 2048x64, 4096x8, 4096x16, 8192x32
 function Bool supported(Integer aw, Integer dw) =
         (aw == 6 && dw == 64) ||
@@ -41,7 +41,7 @@ endmodule
 
 module sram_1p(BRAM_PORT#(Bit#(aw), Bit#(dw)));
     if(!supported(valueOf(aw), valueOf(dw)))
-        errorM("sram_1p: no sg13g2 macro with " + integerToString(2 ** valueOf(aw)) + "x" +
+        errorM("sram_1p: no IHP macro with " + integerToString(2 ** valueOf(aw)) + "x" +
                integerToString(valueOf(dw)) + ", sizes: 64x64, 256x8, 256x16, 256x32, 256x48, 256x64, 512x8, 512x16, 512x32, 512x64, 1024x8, 1024x16, 1024x32, 1024x64, 2048x64, 4096x8, 4096x16, 8192x32");
     let i_ram <- sram_1p_raw;
     return i_ram;

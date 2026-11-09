@@ -39,10 +39,12 @@ YOSYS    ?= yosys
 BSC_VLIB ?= $(abspath $(dir $(shell which bsc))/../lib/Verilog)
 
 # vendor cell models bundled with yosys, ASIC technologies use port stubs from test/cells
+# port stubs of ASIC cells, test/cells/<TECH with / replaced by _>.v
+TEST_CELLS := $(CURDIR)/test/cells/$(subst /,_,$(TECH)).v
 # looked up by TECH with / replaced by _, then by vendor
 YOSYS_LIB_xilinx       := read_verilog -lib +/xilinx/cells_sim.v +/xilinx/cells_xtra.v;
 YOSYS_LIB_lattice_ecp5 := read_verilog -lib +/ecp5/cells_sim.v +/ecp5/cells_bb.v;
-YOSYS_LIB = $(or $(YOSYS_LIB_$(subst /,_,$(TECH))),$(YOSYS_LIB_$(TECH_VENDOR))) $(if $(wildcard $(CURDIR)/test/cells/$(TECH).v),read_verilog -lib $(CURDIR)/test/cells/$(TECH).v;)
+YOSYS_LIB = $(or $(YOSYS_LIB_$(subst /,_,$(TECH))),$(YOSYS_LIB_$(TECH_VENDOR))) $(if $(wildcard $(TEST_CELLS)),read_verilog -lib $(TEST_CELLS);)
 
 .PHONY: check check_all
 check:

@@ -1,4 +1,4 @@
-// port lists of the sg13g2 cells used by ihp_sg13g2, taken from IHP-Open-PDK sg13g2_stdcell.v
+// port lists of the sg13g2 cells used by ihp/sg13g2, taken from IHP-Open-PDK sg13g2_stdcell.v
 (* blackbox *) module sg13g2_buf_1 (X, A);
     output X;
     input A;
@@ -20,7 +20,7 @@ endmodule
 endmodule
 
 
-// sg13g2_io pads and sg13g2_sram macros used by ihp_sg13g2, port lists from IHP-Open-PDK
+// sg13g2_io pads and sg13g2_sram macros used by ihp/sg13g2, port lists from IHP-Open-PDK
 
 (* blackbox *) module sg13g2_IOPadIn (iovdd, iovss, vdd, vss, pad, p2c);
     inout iovdd;

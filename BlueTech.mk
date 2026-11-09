@@ -3,9 +3,9 @@
 #   TECH := xilinx/series7    # before the include, or make TECH=xilinx/series7
 #   include path/to/BlueTech.mk
 #
-# TECH defaults to generic. FPGA technologies are <vendor>/<family>, ASIC technologies a single
-# folder. Each level of TECH is searched from the most specific one up, each followed by its
-# primitives/ folder, then generic and common:
+# TECH defaults to generic. Technologies are <vendor>/<family> (xilinx/series7, ihp/sg13g2) or a
+# single folder (icsprout55). Each level of TECH is searched from the most specific one up, each
+# followed by its primitives/ folder, then generic and common:
 #   xilinx/series7, xilinx/series7/primitives, xilinx, xilinx/primitives, generic, common
 # A cell missing in all TECH levels is taken from generic.
 ifndef BLUETECH_MK_INCLUDED
