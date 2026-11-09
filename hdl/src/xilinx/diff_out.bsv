@@ -1,29 +1,18 @@
 package diff_out;
 
 import Vector :: *;
+import DefaultValue :: *;
 import CellIfc :: *;
+import obufds :: *;
 
-import "BVI" OBUFDS =
-module obufds_raw#(Bit#(1) d)(DiffOut_ifc#(1));
-    default_clock clk();
-    default_reset rst();
-
-    port I = d;
-    method O  p;
-    method OB n;
-
-    path(I, O);
-    path(I, OB);
-    schedule (p, n) CF (p, n);
-endmodule
-
+//OBUFDS per bit with default config, use obufds directly for IOSTANDARD or SLEW
 module diff_out#(Bit#(w) d)(DiffOut_ifc#(w));
-    Vector#(w, DiffOut_ifc#(1)) bufs = newVector;
+    Vector#(w, OBUFDS_ifc) bufs = newVector;
     for(Integer idx = 0; idx < valueOf(w); idx = idx + 1)
-        bufs[idx] <- obufds_raw(d[idx]);
+        bufs[idx] <- obufds(defaultValue, d[idx]);
 
-    function Bit#(1) get_p(DiffOut_ifc#(1) b) = b.p;
-    function Bit#(1) get_n(DiffOut_ifc#(1) b) = b.n;
+    function Bit#(1) get_p(OBUFDS_ifc b) = b.o;
+    function Bit#(1) get_n(OBUFDS_ifc b) = b.ob;
     method p = pack(map(get_p, bufs));
     method n = pack(map(get_n, bufs));
 endmodule

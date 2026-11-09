@@ -13,7 +13,7 @@ hdl/src/common/rtl/                          Verilog for generic oddr/iddr and t
 hdl/src/generic/                             behavioural implementation of every cell, TechInfo
 hdl/src/xilinx/                              cells for all Xilinx families
 hdl/src/xilinx/rtl/                          sync2_async_reg.v, rst_sync_async_reg.v
-hdl/src/xilinx/primitives/                   bufg, bufgce, ibufds, iobuf, bscane2, jtag_sime2, glbl
+hdl/src/xilinx/primitives/                   bufg, bufgce, ibufds, obufds, iobuf, bscane2, jtag_sime2, glbl
 hdl/src/xilinx/series7/                      TechInfo
 hdl/src/xilinx/series7/primitives/           BlueXilinx, plle2_adv, idelaye2
 hdl/src/xilinx/ultrascale_plus/              TechInfo
@@ -23,8 +23,11 @@ hdl/src/lattice/ecp5/primitives/             BlueLattice, dcca, bb, ilvds, delay
 hdl/src/ihp/                                 sram_1p, sram_2p for both IHP processes (sg13g2_sram macros)
 hdl/src/ihp/rtl/                             sram_1p_ihp.v, sram_2p_ihp.v macro selection
 hdl/src/ihp/sg13g2/                          TechInfo, cells (sg13g2_stdcell, sg13g2_io)
+hdl/src/ihp/sg13g2/primitives/               iopad: in, out, triout, inout pads, 4/16/30 mA
 hdl/src/ihp/sg13cmos5l/                      TechInfo, cells (sg13cmos5l_stdcell, sg13cmos5l_io)
+hdl/src/ihp/sg13cmos5l/primitives/           iopad: in, out, triout, inout pads, 4/16/30 mA
 hdl/src/icsprout55/                          TechInfo, cells (ics55_LLSC_H7CR, RVT)
+hdl/src/icsprout55/primitives/               pbmux: pad with drive, pull, Schmitt and open drain config
 hdl/test/                                    tech_test_top, testbench, cells/<TECH, / as _>.v port stubs
 script/                                      prepare_rtl.py, inout alias expansion for yosys
 ```
@@ -70,7 +73,8 @@ import BlueLattice :: *;   // primitives of the selected Lattice family, ClockWi
 ```
 
 `TechCells` exports the cell modules only; `*_raw` wrappers are not exported. `BlueXilinx` and
-`BlueLattice` exist once per family and export only that family's primitives.
+`BlueLattice` exist once per family and export only that family's primitives. ASIC primitives are
+imported by package (`import iopad :: *;`, `import pbmux :: *;`).
 
 ## Cells
 
@@ -102,6 +106,9 @@ import BlueLattice :: *;   // primitives of the selected Lattice family, ClockWi
 - Pad drivers: 4 mA on ihp, 8 mA on icsprout55; pad supply pins are left unconnected.
 - Interfaces are in `CellIfc`; `sram_1p`/`sram_2p` use `BRAM_PORT`/`BRAM_DUAL_PORT` from `BRAMCore`.
 - Timing and port behaviour of each cell are documented in `CellIfc.bsv` and the generic implementation.
+- Cells use default settings. Pads and differential buffers with other settings (drive strength,
+  pulls, Schmitt input, open drain, `DIFF_TERM`, `IOSTANDARD`) come from the tech primitives:
+  `iopad` (ihp), `pbmux` (icsprout55), `ibufds`/`obufds`/`iobuf` (xilinx).
 - `buffer` is not named `buf`, which bsc reserves as a Verilog keyword. -->
 
 ## Extending

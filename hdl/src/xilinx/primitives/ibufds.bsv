@@ -50,4 +50,24 @@ module ibufds_clock#(IBUFDS_Config cfg, Clock clk_p, Clock clk_n)(Clock);
 endmodule
 
 
+//data input, same config as the clock version
+import "BVI" IBUFDS =
+module ibufds#(IBUFDS_Config cfg, Bit#(1) i, Bit#(1) ib)(ReadOnly#(Bit#(1)));
+    parameter DIFF_TERM    = cfg.p_DIFF_TERM;
+    parameter IBUF_LOW_PWR = cfg.p_IBUF_LOW_PWR;
+    parameter IOSTANDARD   = cfg.p_IOSTANDARD;
+
+    default_clock clk();
+    default_reset rst();
+
+    port I  = i;
+    port IB = ib;
+    method O _read;
+
+    path(I, O);
+    path(IB, O);
+    schedule _read CF _read;
+endmodule
+
+
 endpackage
