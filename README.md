@@ -20,7 +20,7 @@ hdl/src/common/rtl/                          Verilog for generic oddr/iddr and t
 hdl/src/generic/                             behavioural implementation of every cell, TechInfo
 hdl/src/xilinx/                              cells for all Xilinx families
 hdl/src/xilinx/rtl/                          sync2_async_reg.v, rst_sync_async_reg.v
-hdl/src/xilinx/primitives/                   bufg, bufgce, ibufds, obufds, iobuf, bscane2, jtag_sime2, glbl
+hdl/src/xilinx/primitives/                   bufg, bufgce, ibuf, obuf, ibufds, obufds, iobuf, bscane2, jtag_sime2, glbl
 hdl/src/xilinx/series7/                      TechInfo
 hdl/src/xilinx/series7/primitives/           BlueXilinx, plle2_adv, idelaye2
 hdl/src/xilinx/ultrascale_plus/              TechInfo
@@ -83,6 +83,10 @@ import BlueLattice :: *;   // primitives of the selected Lattice family, ClockWi
 `BlueLattice` exist once per family and export only that family's primitives. ASIC primitives are
 imported by package (`import iopad :: *;`, `import pbmux :: *;`).
 
+`ClockWires` provides `mkClockFromBit`, `reset_wire`, and `mkPinValue` for
+connecting physical pins to clocked logic. Its Verilog adapters are in the
+common RTL directory added by `BlueTech.mk`.
+
 ## Cells
 
 | Module                                              | generic                    | xilinx            | lattice/ecp5 | ihp/sg13g2        | ihp/sg13cmos5l    | icsprout55  |
@@ -99,8 +103,8 @@ imported by package (`import iopad :: *;`, `import pbmux :: *;`).
 | `clk_out(clk)`                                      | `oddr` with rise 1, fall 0 |                   |              |                   |                   |             |
 | `oddr`                                              | `oddr_generic.v`           | `ODDR` / `ODDRE1` | `ODDRX1F`    |                   |                   |             |
 | `iddr(d)`                                           | `iddr_generic.v`           | `IDDR` / `IDDRE1` | `IDDRX1F`    |                   |                   |             |
-| `in_buf(Bit#(n))`                                   | wire                       |                   |              | `IOPadIn`         | `IOPadIn`         | `PBMUX`     |
-| `out_buf(Bit#(n))`                                  | wire                       |                   |              | `IOPadOut4mA`     | `IOPadOut4mA`     | `PBMUX`     |
+| `in_buf(Bit#(n))`                                   | wire                       | `IBUF`            |              | `IOPadIn`         | `IOPadIn`         | `PBMUX`     |
+| `out_buf(Bit#(n))`                                  | wire                       | `OBUF`            |              | `IOPadOut4mA`     | `IOPadOut4mA`     | `PBMUX`     |
 | `io_buf`                                            | `TriState`                 | `IOBUF`           | `BB`         | `IOPadInOut4mA`   | `IOPadInOut4mA`   | `PBMUX`     |
 | `diff_in(Bit#(n) p, Bit#(n) n)`                     | positive leg               | `IBUFDS`          | `ILVDS`      |                   |                   |             |
 | `diff_out(Bit#(n))`                                 | `d`, `~d`                  | `OBUFDS`          | `OLVDS`      |                   |                   |             |
@@ -146,3 +150,14 @@ make check_all                   # check for every TECH
 - The `rtl/` folders of all TECH levels are on the Verilog and yosys library path.
 - Bluesim does not simulate imported Verilog cells: non-generic techs and the generic `oddr`, `iddr`
   and `clk_out` are checked in Verilog only.
+
+## Example project
+
+[Capture and replay](examples/capture-replay/) shows how a downstream BSVTools
+project imports BlueTech for a shared tri-state data bus, command and status pads,
+and two 256-byte SRAM banks. It includes Vivado synthesis for Artix-7 and routed
+LibreLane layouts for IHP SG13G2 and SG13CMOS5L.
+
+| Artix-7 placement | SG13G2 routed layout | SG13CMOS5L routed layout |
+|---|---|---|
+| [![Artix-7 placement showing the I/O bank, logic, and block RAM](examples/capture-replay/docs/artix7-placement.png)](examples/capture-replay/docs/artix7-placement.png) | [![Routed SG13G2 layout](examples/capture-replay/docs/sg13g2.png)](examples/capture-replay/docs/sg13g2.png) | [![Routed SG13CMOS5L layout](examples/capture-replay/docs/sg13cmos5l.png)](examples/capture-replay/docs/sg13cmos5l.png) |

@@ -1,0 +1,52 @@
+VERSION 5.8 ;
+DIVIDERCHAR "/" ;
+BUSBITCHARS "[]" ;
+DESIGN mkCaptureReplay ;
+UNITS DISTANCE MICRONS 1000 ;
+DIEAREA ( 0 0 ) ( 800000 640000 ) ;
+PINS 14 ;
+    - clk + NET clk + DIRECTION INPUT + USE SIGNAL
+      + PORT + LAYER Metal3 ( -500 -200 ) ( 500 200 )
+      + FIXED ( 17500 185220 ) N ;
+    - request + NET request + DIRECTION INPUT + USE SIGNAL
+      + PORT + LAYER Metal3 ( -500 -200 ) ( 500 200 )
+      + FIXED ( 17500 275100 ) N ;
+    - replay + NET replay + DIRECTION INPUT + USE SIGNAL
+      + PORT + LAYER Metal3 ( -500 -200 ) ( 500 200 )
+      + FIXED ( 17500 364980 ) N ;
+    - reset_n + NET reset_n + DIRECTION INPUT + USE SIGNAL
+      + PORT + LAYER Metal3 ( -500 -200 ) ( 500 200 )
+      + FIXED ( 17500 454860 ) N ;
+    - ready + NET ready + DIRECTION OUTPUT + USE SIGNAL
+      + PORT + LAYER Metal3 ( -500 -200 ) ( 500 200 )
+      + FIXED ( 782500 259980 ) N ;
+    - valid + NET valid + DIRECTION OUTPUT + USE SIGNAL
+      + PORT + LAYER Metal3 ( -500 -200 ) ( 500 200 )
+      + FIXED ( 782500 370020 ) N ;
+    - data_0 + NET data_0 + DIRECTION INOUT + USE SIGNAL
+      + PORT + LAYER Metal2 ( -200 -500 ) ( 200 500 )
+      + FIXED ( 250080 17500 ) N ;
+    - data_1 + NET data_1 + DIRECTION INOUT + USE SIGNAL
+      + PORT + LAYER Metal2 ( -200 -500 ) ( 200 500 )
+      + FIXED ( 349920 17500 ) N ;
+    - data_2 + NET data_2 + DIRECTION INOUT + USE SIGNAL
+      + PORT + LAYER Metal2 ( -200 -500 ) ( 200 500 )
+      + FIXED ( 450240 17500 ) N ;
+    - data_3 + NET data_3 + DIRECTION INOUT + USE SIGNAL
+      + PORT + LAYER Metal2 ( -200 -500 ) ( 200 500 )
+      + FIXED ( 550080 17500 ) N ;
+    - data_4 + NET data_4 + DIRECTION INOUT + USE SIGNAL
+      + PORT + LAYER Metal2 ( -200 -500 ) ( 200 500 )
+      + FIXED ( 250080 622500 ) N ;
+    - data_5 + NET data_5 + DIRECTION INOUT + USE SIGNAL
+      + PORT + LAYER Metal2 ( -200 -500 ) ( 200 500 )
+      + FIXED ( 349920 622500 ) N ;
+    - data_6 + NET data_6 + DIRECTION INOUT + USE SIGNAL
+      + PORT + LAYER Metal2 ( -200 -500 ) ( 200 500 )
+      + FIXED ( 450240 622500 ) N ;
+    - data_7 + NET data_7 + DIRECTION INOUT + USE SIGNAL
+      + PORT + LAYER Metal2 ( -200 -500 ) ( 200 500 )
+      + FIXED ( 550080 622500 ) N ;
+END PINS
+
+END DESIGN
