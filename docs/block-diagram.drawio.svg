@@ -1,0 +1,853 @@
+<svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" style="background: #FFFFFF; background-color: light-dark(#FFFFFF, #121212); color-scheme: light;" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1332px" height="662px" viewBox="0 0 1332 662" content="&lt;mxfile&gt;&lt;diagram id=&quot;bluetech&quot; name=&quot;bluetech&quot;&gt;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&lt;/diagram&gt;&lt;/mxfile&gt;">
+    <defs/>
+    <rect fill="#FFFFFF" width="100%" height="100%" x="0" y="0" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+    <g>
+        <g data-cell-id="0">
+            <g data-cell-id="1">
+                <g data-cell-id="design">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="82" y="0" width="1160" height="620" fill="none" stroke="#000000" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="title">
+                    <g>
+                        <rect x="92" y="7" width="220" height="24" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" font-weight="bold" text-anchor="start" font-size="13px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="94" y="24.5">
+                                FPGA / ASIC design
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="clocking">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="112" y="45" width="1100" height="145" fill="#f2f2f2" stroke="#7f7f7f" stroke-dasharray="4 3" pointer-events="all" style="fill: light-dark(rgb(242, 242, 242), rgb(29, 29, 29)); stroke: light-dark(rgb(127, 127, 127), rgb(128, 128, 128));"/>
+                    </g>
+                    <g>
+                        <g fill="#404040" font-family="Helvetica" font-weight="bold" text-anchor="start" font-size="11px" style="fill: light-dark(rgb(64, 64, 64), rgb(182, 182, 182));">
+                            <text x="120" y="65">
+                                CLOCK CONDITIONING
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="io">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="112" y="260" width="180" height="325" fill="#f2f2f2" stroke="#7f7f7f" stroke-dasharray="4 3" pointer-events="all" style="fill: light-dark(rgb(242, 242, 242), rgb(29, 29, 29)); stroke: light-dark(rgb(127, 127, 127), rgb(128, 128, 128));"/>
+                    </g>
+                    <g>
+                        <g fill="#404040" font-family="Helvetica" font-weight="bold" text-anchor="start" font-size="11px" style="fill: light-dark(rgb(64, 64, 64), rgb(182, 182, 182));">
+                            <text x="120" y="280">
+                                I/O
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="domain_a">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="342" y="260" width="330" height="325" fill="#f2f2f2" stroke="#7f7f7f" stroke-dasharray="4 3" pointer-events="all" style="fill: light-dark(rgb(242, 242, 242), rgb(29, 29, 29)); stroke: light-dark(rgb(127, 127, 127), rgb(128, 128, 128));"/>
+                    </g>
+                    <g>
+                        <g fill="#404040" font-family="Helvetica" font-weight="bold" text-anchor="start" font-size="11px" style="fill: light-dark(rgb(64, 64, 64), rgb(182, 182, 182));">
+                            <text x="392" y="280">
+                                CLOCK DOMAIN A
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="domain_b">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="682" y="260" width="410" height="325" fill="#f2f2f2" stroke="#7f7f7f" stroke-dasharray="4 3" pointer-events="all" style="fill: light-dark(rgb(242, 242, 242), rgb(29, 29, 29)); stroke: light-dark(rgb(127, 127, 127), rgb(128, 128, 128));"/>
+                    </g>
+                    <g>
+                        <g fill="#404040" font-family="Helvetica" font-weight="bold" text-anchor="start" font-size="11px" style="fill: light-dark(rgb(64, 64, 64), rgb(182, 182, 182));">
+                            <text x="812" y="280">
+                                CLOCK DOMAIN B
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="clk_p">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 32 105 L 182 105" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="clk_n">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 32 125 L 182 125" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="clock_pin">
+                    <g>
+                        <rect x="4" y="64" width="110" height="24" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" text-anchor="middle" font-size="11px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="59" y="80.5">
+                                clk_p / clk_n
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="diff_clk">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 182 85 L 232 115 L 182 145 Z" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="plus">
+                    <g>
+                        <rect x="183" y="93" width="15" height="14" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" text-anchor="middle" font-size="11px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="190.5" y="104.5">
+                                +
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="minus">
+                    <g>
+                        <rect x="183" y="119" width="15" height="14" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" text-anchor="middle" font-size="11px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="190.5" y="130.5">
+                                −
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="diff_clk_label">
+                    <g>
+                        <rect x="147" y="151" width="122" height="22" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="'Courier New'" font-weight="bold" text-anchor="middle" font-size="13px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="208" y="167.5">
+                                clk_diff_in
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="clock_to_buf">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 232 115 L 302 115" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="clock_buf">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 302 93 L 344 115 L 302 137 Z" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="buf_label">
+                    <g>
+                        <rect x="276" y="151" width="95" height="22" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="'Courier New'" font-weight="bold" text-anchor="middle" font-size="13px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="323.5" y="167.5">
+                                clk_buf
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="clock_to_mux">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 344 115 L 377 115 L 377 100 L 417 100" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="mux">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 417 85 L 459 97 L 459 133 L 417 145 Z" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="alternate_clk">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 372 150 L 392 150 L 392 130 L 417 130" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="alt_label">
+                    <g>
+                        <rect x="341" y="155" width="85" height="20" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" text-anchor="middle" font-size="11px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="383.5" y="169.5">
+                                alt_clk
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="mux_select">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 438 70 L 438 91" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="select_label">
+                    <g>
+                        <rect x="413" y="48" width="50" height="18" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" text-anchor="middle" font-size="11px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="438" y="61.5">
+                                select
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="mux_label">
+                    <g>
+                        <rect x="393" y="151" width="90" height="22" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="'Courier New'" font-weight="bold" text-anchor="middle" font-size="13px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="438" y="167.5">
+                                clk_mux2
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="mux_to_gate">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 459 115 L 567 115" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="gate">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 567 90 L 594.5 90 C 631.17 90 631.17 140 594.5 140 L 567 140 Z" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" text-anchor="middle" font-size="13px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="594.5" y="120.5">
+                                &amp;
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="gate_en">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 587 70 L 587 90" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="enable_label">
+                    <g>
+                        <rect x="563" y="48" width="48" height="18" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" text-anchor="middle" font-size="11px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="587" y="61.5">
+                                enable
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="gate_label">
+                    <g>
+                        <rect x="550" y="151" width="90" height="22" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="'Courier New'" font-weight="bold" text-anchor="middle" font-size="13px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="595" y="167.5">
+                                clk_gate
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="clock_bus">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 622 115 L 697 115 L 697 225 L 792 225 L 792 260" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="clock_a">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 362 115 L 362 225 L 372 225 L 372 260" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="clk_branch">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="362" cy="115" rx="2" ry="2" fill="#000000" stroke="#000000" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="clk_port_a">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 367 259 L 377 265 L 367 271 Z" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" transform="rotate(90,372,265)" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="clk_text_a">
+                    <g>
+                        <rect x="380" y="280" width="38" height="18" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" text-anchor="start" font-size="11px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="382" y="293.5">
+                                clk
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="local_clk_a">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 372 270 L 372 420 L 412 420" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="clk_port_b">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 787 259 L 797 265 L 787 271 Z" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" transform="rotate(90,792,265)" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="clk_text_b">
+                    <g>
+                        <rect x="800" y="280" width="38" height="18" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" text-anchor="start" font-size="11px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="802" y="293.5">
+                                clk
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="local_clk_b">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 792 270 L 792 420 L 832 420" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="reset_bus">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 32 245 L 942 245 L 942 295" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="reset_label">
+                    <g>
+                        <rect x="8" y="217" width="80" height="22" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" text-anchor="middle" font-size="11px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="48" y="232.5">
+                                reset
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="reset_a">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 522 245 L 522 295" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="rst_branch">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="522" cy="245" rx="2" ry="2" fill="#000000" stroke="#000000" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="rst_a">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="462" y="295" width="120" height="40" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="'Courier New'" font-weight="bold" text-anchor="middle" font-size="13px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="522" y="320.5">
+                                rst_sync
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="rst_to_logic_a">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 522 335 L 522 356.88" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                        <path d="M 522 363.88 L 518.5 356.88 L 525.5 356.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="rst_out_a">
+                    <g>
+                        <rect x="527" y="339" width="35" height="18" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" text-anchor="start" font-size="11px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="529" y="352.5">
+                                rst
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="rst_b">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="882" y="295" width="120" height="40" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="'Courier New'" font-weight="bold" text-anchor="middle" font-size="13px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="942" y="320.5">
+                                rst_sync
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="rst_to_logic_b">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 942 335 L 942 356.88" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                        <path d="M 942 363.88 L 938.5 356.88 L 945.5 356.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="rst_out_b">
+                    <g>
+                        <rect x="947" y="339" width="35" height="18" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" text-anchor="start" font-size="11px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="949" y="352.5">
+                                rst
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="data_in">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 32 400 L 167 400" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="input_label">
+                    <g>
+                        <rect x="0" y="373" width="92" height="20" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" text-anchor="middle" font-size="11px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="46" y="387.5">
+                                control_in
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="input_buffer">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 167 378 L 209 400 L 167 422 Z" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="input_buf_label">
+                    <g>
+                        <rect x="141" y="431" width="95" height="22" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="'Courier New'" font-weight="bold" text-anchor="middle" font-size="13px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="188.5" y="447.5">
+                                in_buf
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="input_to_core">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 209 400 L 403.88 400" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                        <path d="M 410.88 400 L 403.88 403.5 L 403.88 396.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="logic_a">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="412" y="365" width="190" height="80" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" text-anchor="middle" font-size="13px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="507" y="410.5">
+                                User logic
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="logic_b">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="832" y="365" width="190" height="80" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" text-anchor="middle" font-size="13px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="927" y="410.5">
+                                User logic
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="to_sync">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 602 400 L 692 400" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="sync_ff_0">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="692" y="380" width="30" height="40" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="sync_d_0">
+                    <g>
+                        <rect x="693" y="384" width="12" height="15" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" text-anchor="middle" font-size="9px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="699" y="395">
+                                D
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="sync_q_0">
+                    <g>
+                        <rect x="709" y="384" width="12" height="15" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" text-anchor="middle" font-size="9px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="715" y="395">
+                                Q
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="sync_clk_0">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 692 406 L 698 410 L 692 414 Z" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="sync_ff_1">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="730" y="380" width="30" height="40" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="sync_d_1">
+                    <g>
+                        <rect x="731" y="384" width="12" height="15" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" text-anchor="middle" font-size="9px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="737" y="395">
+                                D
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="sync_q_1">
+                    <g>
+                        <rect x="747" y="384" width="12" height="15" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" text-anchor="middle" font-size="9px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="753" y="395">
+                                Q
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="sync_clk_1">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 730 406 L 736 410 L 730 414 Z" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="sync_middle">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 722 400 L 730 400" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="from_sync">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 760 400 L 823.88 400" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                        <path d="M 830.88 400 L 823.88 403.5 L 823.88 396.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="sync_label">
+                    <g>
+                        <rect x="667" y="337" width="118" height="23" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="'Courier New'" font-weight="bold" text-anchor="middle" font-size="13px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="726" y="354">
+                                sync2
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="single_bit">
+                    <g>
+                        <rect x="662" y="358" width="128" height="18" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" text-anchor="middle" font-size="11px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="726" y="371.5">
+                                single-bit control
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="sync_clock">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 792 420 L 792 435 L 686 435 L 686 410 L 692 410" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="sync_clock2">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 724 435 L 724 410 L 730 410" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="sync_clk_dot">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="724" cy="435" rx="2" ry="2" fill="#000000" stroke="#000000" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="logic_to_output">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 1022 400 L 1142 400" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="output_buffer">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 1142 378 L 1184 400 L 1142 422 Z" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="output_buf_label">
+                    <g>
+                        <rect x="1092" y="431" width="140" height="22" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="'Courier New'" font-weight="bold" text-anchor="middle" font-size="13px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="1162" y="447.5">
+                                out_buf
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="data_out">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 1184 400 L 1292 400" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="output_label">
+                    <g>
+                        <rect x="1246" y="373" width="84" height="20" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" text-anchor="middle" font-size="11px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="1288" y="387.5">
+                                control_out
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="logic_clk_a">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 412 414 L 420 420 L 412 426 Z" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="logic_clk_b">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 832 414 L 840 420 L 832 426 Z" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="sram">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="432" y="495" width="150" height="60" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="'Courier New'" font-weight="bold" text-anchor="middle" font-size="13px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="507" y="530.5">
+                                sram_1p / sram_2p
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="ram_array1">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 440 495 L 440 555" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="ram_array2">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 574 495 L 574 555" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="memory_down">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 507 453.12 L 507 486.88" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                        <path d="M 507 446.12 L 510.5 453.12 L 503.5 453.12 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                        <path d="M 507 493.88 L 503.5 486.88 L 510.5 486.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="mem_port">
+                    <g>
+                        <rect x="517" y="459" width="100" height="22" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" text-anchor="start" font-size="11px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="519" y="474.5">
+                                memory port
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="ddr">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="142" y="495" width="120" height="60" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="'Courier New'" font-weight="bold" text-anchor="middle" font-size="13px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="202" y="530.5">
+                                iddr / oddr
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="ddr_clk">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 142 532 L 150 538 L 142 544 Z" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="ddr_caption">
+                    <g>
+                        <rect x="135" y="560" width="135" height="18" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" text-anchor="middle" font-size="11px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="202.5" y="573.5">
+                                DDR I/O
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="ddr_pad">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 40.12 520 L 133.88 520" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                        <path d="M 33.12 520 L 40.12 516.5 L 40.12 523.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                        <path d="M 140.88 520 L 133.88 523.5 L 133.88 516.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="ddr_logic">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 270.12 520 L 317 520 L 317 470 L 442 470 L 442 453.12" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                        <path d="M 263.12 520 L 270.12 516.5 L 270.12 523.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                        <path d="M 442 446.12 L 445.5 453.12 L 438.5 453.12 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="ddr_data_label">
+                    <g>
+                        <rect x="0" y="491" width="92" height="20" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" text-anchor="middle" font-size="11px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="46" y="505.5">
+                                data_ddr
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="caption">
+                    <g>
+                        <rect x="82" y="633" width="1160" height="28" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" text-anchor="middle" font-size="14px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="662" y="653">
+                                BlueTech. Technology cells around portable Bluespec logic
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="io_driver">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 1142 490 L 1184 510 L 1142 530 Z" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="io_receiver">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 1142 540 L 1184 560 L 1142 580 Z" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" transform="rotate(180,1163,560)" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="io_drive">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 1002 445 L 1002 510 L 1142 510" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="io_enable">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 972 445 L 972 470 L 1163 470 L 1163 500" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="io_pad">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 1184 510 L 1292 510" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="io_sense">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 1212 510 L 1212 560 L 1184 560" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="io_read">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 1142 560 L 922 560 L 922 453.12" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                        <path d="M 922 446.12 L 925.5 453.12 L 918.5 453.12 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="io_junction">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="1212" cy="510" rx="2" ry="2" fill="#000000" stroke="#000000" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); stroke: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                    </g>
+                </g>
+                <g data-cell-id="io_o">
+                    <g>
+                        <rect x="1052" y="487" width="40" height="18" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" text-anchor="middle" font-size="11px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="1072" y="500.5">
+                                o
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="io_oe">
+                    <g>
+                        <rect x="1052" y="448" width="40" height="18" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" text-anchor="middle" font-size="11px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="1072" y="461.5">
+                                oe
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="io_i">
+                    <g>
+                        <rect x="1052" y="537" width="40" height="18" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" text-anchor="middle" font-size="11px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="1072" y="550.5">
+                                i
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="io_pin">
+                    <g>
+                        <rect x="1252" y="483" width="80" height="20" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="Helvetica" text-anchor="middle" font-size="11px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="1292" y="497.5">
+                                io
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="io_cell_name">
+                    <g>
+                        <rect x="1113" y="586" width="100" height="24" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g fill="#000000" font-family="'Courier New'" font-weight="bold" text-anchor="middle" font-size="13px" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                            <text x="1163" y="603.5">
+                                io_buf
+                            </text>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

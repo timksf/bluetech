@@ -3,6 +3,12 @@
 Technology cell library for Bluespec. Portable cells with per-technology implementations, and
 vendor primitives per FPGA family.
 
+Typical integration points for the technology cells are shown below. The clock mux can select
+an independent clock for domain B; `sync2` carries a single-bit control between the domains.
+Cell implementations are selected by `TECH`; device-specific details are in the vendor documentation.
+
+![Technology cells around portable Bluespec logic](docs/block-diagram.drawio.svg)
+
 ## Layout
 
 ```
