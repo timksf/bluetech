@@ -2,6 +2,8 @@ package ClockWires;
 
 import Clocks :: *;
 
+import CellIfc :: *;
+
 interface ClockWire_ifc;
     interface Clock clk;
     method Action drive(Bit#(1) value);
@@ -35,6 +37,28 @@ module reset_wire#(Bit#(1) reset_n)(ResetWire_ifc);
     default_reset control_rst();
     port WVAL clocked_by(control_clk) reset_by(control_rst) = reset_n;
     output_reset rst(WGET) clocked_by(no_clock);
+endmodule
+
+import "BVI" bit_to_clock =
+module mkClockFromBit#(Bit#(1) value)(ClockOut_ifc);
+    default_clock no_clock;
+    default_reset no_reset;
+
+    port WVAL = value;
+    output_clock clk_o(WGET);
+endmodule
+
+//combinational pin value with no clock at the module boundary
+import "BVI" clock_to_bit =
+module mkPinValue#(Clock core_clk, Bit#(1) value)(ReadOnly#(Bit#(1)));
+    default_clock no_clock;
+    default_reset no_reset;
+
+    input_clock core_clk() = core_clk;
+    port WVAL clocked_by(core_clk) reset_by(no_reset) = value;
+    method WGET _read() clocked_by(no_clock) reset_by(no_reset);
+    path(WVAL, WGET);
+    schedule _read CF _read;
 endmodule
 
 endpackage
