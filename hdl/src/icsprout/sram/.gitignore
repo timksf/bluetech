@@ -1,0 +1,3 @@
+# compiler packages and their extracted folders stay local, their license is not final
+*.tar.gz
+*/

@@ -33,6 +33,20 @@ interface TestTop_ifc;
     method Bit#(32) ram2_rdata_b;
 endinterface
 
+`ifdef TECH_ICSPROUT
+//icsprout has no dual port SRAM macros and its sram_2p is an elaboration error, stand-in for the top
+function BRAM_DUAL_PORT#(Bit#(8), Bit#(32)) no_sram_2p();
+    BRAM_PORT#(Bit#(8), Bit#(32)) p = interface BRAM_PORT;
+        method Action put(Bool we, Bit#(8) a, Bit#(32) d) = noAction;
+        method read = 0;
+    endinterface;
+    return interface BRAM_DUAL_PORT;
+        interface a = p;
+        interface b = p;
+    endinterface;
+endfunction
+`endif
+
 (* synthesize *)
 module tech_test_top#(Clock clk_b, Clock clk_p, Clock clk_n, Reset rst_b, Bit#(4) din, Bool gate, Bool sel,
                       Bool we, Bit#(8) addr, Bit#(32) wdata)(TestTop_ifc);
@@ -58,7 +72,11 @@ module tech_test_top#(Clock clk_b, Clock clk_p, Clock clk_n, Reset rst_b, Bit#(4
     let i_rx    <- diff_in(din[1:0], din[3:2]);
     let i_tx    <- diff_out(din);
     BRAM_PORT#(Bit#(8), Bit#(32))      i_ram1 <- sram_1p;
+`ifdef TECH_ICSPROUT
+    BRAM_DUAL_PORT#(Bit#(8), Bit#(32)) i_ram2 = no_sram_2p;
+`else
     BRAM_DUAL_PORT#(Bit#(8), Bit#(32)) i_ram2 <- sram_2p;
+`endif
 
     (* fire_when_enabled, no_implicit_conditions *)
     rule drive;
