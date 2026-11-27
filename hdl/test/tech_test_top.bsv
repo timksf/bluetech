@@ -17,6 +17,7 @@ interface TestTop_ifc;
     interface Clock clk_diff;
 
     interface IOBuf_ifc pad;
+    interface IOBuf_ifc pad_fast;
 
     interface Reset rst_synced;
     method Bit#(1) oddr_q;
@@ -25,6 +26,7 @@ interface TestTop_ifc;
     method Bit#(1) clk_fwd;
     method Bit#(4) in_pad;
     method Bit#(4) out_pad;
+    method Bit#(4) out_pad_strong;
     method Bit#(2) diff_rx;
     method Bit#(4) diff_tx_p;
     method Bit#(4) diff_tx_n;
@@ -62,6 +64,7 @@ module tech_test_top#(Clock clk_b, Clock clk_p, Clock clk_n, Reset rst_b, Bit#(4
     let i_mux   <- clk_mux2(clk, clk_b);
     let c_diff  <- clk_diff_in(clk_p, clk_n);
     let i_pad   <- io_buf;
+    let i_padf  <- io_buf_drive(PAD_DRIVE_MID);
 
     let r_sync  <- rst_sync(rst_b);
     let i_oddr  <- oddr;
@@ -69,6 +72,7 @@ module tech_test_top#(Clock clk_b, Clock clk_p, Clock clk_n, Reset rst_b, Bit#(4
     let p_clk   <- clk_out(clk_b);
     let i_in    <- in_buf(din);
     let i_out   <- out_buf(r_flop);
+    let i_outs  <- out_buf_drive(PAD_DRIVE_HIGH, r_flop);
     let i_rx    <- diff_in(din[1:0], din[3:2]);
     let i_tx    <- diff_out(din);
     BRAM_PORT#(Bit#(8), Bit#(32))      i_ram1 <- sram_1p;
@@ -100,21 +104,23 @@ module tech_test_top#(Clock clk_b, Clock clk_p, Clock clk_n, Reset rst_b, Bit#(4
     interface clk_mux   = i_mux.clk;
     interface clk_diff  = c_diff;
 
-    interface pad = i_pad;
+    interface pad      = i_pad;
+    interface pad_fast = i_padf;
 
-    interface rst_synced = r_sync;
-    method oddr_q       = i_oddr.q;
-    method iddr_rise    = i_iddr.rise;
-    method iddr_fall    = i_iddr.fall;
-    method clk_fwd      = p_clk;
-    method in_pad       = i_in;
-    method out_pad      = i_out;
-    method diff_rx      = i_rx;
-    method diff_tx_p    = i_tx.p;
-    method diff_tx_n    = i_tx.n;
-    method ram1_rdata   = i_ram1.read;
-    method ram2_rdata_a = i_ram2.a.read;
-    method ram2_rdata_b = i_ram2.b.read;
+    interface rst_synced  = r_sync;
+    method oddr_q         = i_oddr.q;
+    method iddr_rise      = i_iddr.rise;
+    method iddr_fall      = i_iddr.fall;
+    method clk_fwd        = p_clk;
+    method in_pad         = i_in;
+    method out_pad        = i_out;
+    method out_pad_strong = i_outs;
+    method diff_rx        = i_rx;
+    method diff_tx_p      = i_tx.p;
+    method diff_tx_n      = i_tx.n;
+    method ram1_rdata     = i_ram1.read;
+    method ram2_rdata_a   = i_ram2.a.read;
+    method ram2_rdata_b   = i_ram2.b.read;
 endmodule
 
 endpackage

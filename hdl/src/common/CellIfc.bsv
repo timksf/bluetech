@@ -42,6 +42,10 @@ interface IOBuf_ifc;
     interface Inout#(Bit#(1)) io;
 endinterface
 
+//drive strength of a pad driver, mapped per technology: LOW for static and slow pins, MID for fast signals,
+//HIGH the strongest driver for heavy loads; technologies without drive settings ignore it
+typedef enum { PAD_DRIVE_LOW, PAD_DRIVE_MID, PAD_DRIVE_HIGH } PadDrive_t deriving(Bits, Eq, FShow);
+
 //DDR output, rise and fall are sampled together on the rising edge, rise is driven while the
 //clock is high and fall while it is low; both are 0 in cycles without write
 //q is meant for a pad and has no clock

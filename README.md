@@ -112,6 +112,8 @@ common RTL directory added by `BlueTech.mk`.
 | `in_buf(Bit#(n))`                                   | wire                       | `IBUF`            |              | `IOPadIn`         | `IOPadIn`         | `PBMUX`               | `PDISDU`                |
 | `out_buf(Bit#(n))`                                  | wire                       | `OBUF`            |              | `IOPadOut4mA`     | `IOPadOut4mA`     | `PBMUX`               | `PDBSDU`                |
 | `io_buf`                                            | `TriState`                 | `IOBUF`           | `BB`         | `IOPadInOut4mA`   | `IOPadInOut4mA`   | `PBMUX`               | `PDBSDU`                |
+| `out_buf_drive(drive, Bit#(n))`                     | `out_buf`                  | `out_buf`         | `out_buf`    | `IOPadOut*mA`     | `IOPadOut*mA`     | `PBMUX`               | `PDBSDU`                |
+| `io_buf_drive(drive)`                               | `io_buf`                   | `io_buf`          | `io_buf`     | `IOPadInOut*mA`   | `IOPadInOut*mA`   | `PBMUX`               | `PDBSDU`                |
 | `diff_in(Bit#(n) p, Bit#(n) n)`                     | positive leg               | `IBUFDS`          | `ILVDS`      |                   |                   |                       |                         |
 | `diff_out(Bit#(n))`                                 | `d`, `~d`                  | `OBUFDS`          | `OLVDS`      |                   |                   |                       |                         |
 | `sram_1p`                                           | `mkBRAMCore1`              |                   |              | `RM_IHPSG13_1P_*` | `RM_IHPSG13_1P_*` | `ics55_ecos_sram_*`   | `ics55_ecos_sram_*`     |
@@ -121,6 +123,9 @@ common RTL directory added by `BlueTech.mk`.
 - xilinx `A / B`: series7 / ultrascale_plus.
 - Library prefixes `sg13g2_`, `sg13cmos5l_` and `P65_1233_` and the icsprout Vt suffixes (`H7R`, `_9TSVT`) are omitted.
 - Pad drivers: 4 mA on ihp, 8 mA on icsprout/ics55v1, drive code 4 of 0-7 on icsprout/ics55v2; pad supply pins are left unconnected.
+- `io_buf_drive`/`out_buf_drive` take a portable `PadDrive_t` (`PAD_DRIVE_LOW`, `MID`, `HIGH`): 4/16/30 mA on ihp,
+  2/8/16 mA on icsprout/ics55v1, drive code 0/3/7 (relative strength 1/4/9) on icsprout/ics55v2; FPGA and generic
+  builds use their `io_buf`/`out_buf`. LOW is for static and slow pins, MID for fast signals, HIGH for heavy loads.
 - Interfaces are in `CellIfc`; `sram_1p`/`sram_2p` use `BRAM_PORT`/`BRAM_DUAL_PORT` from `BRAMCore`.
 - Timing and port behaviour of each cell are documented in `CellIfc.bsv` and the generic implementation.
 - Cells use default settings. Pads and differential buffers with other settings (drive strength,

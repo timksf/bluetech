@@ -107,3 +107,43 @@ endmodule
     input [31:0] B_BIST_DIN;
     input [31:0] B_BIST_BM;
 endmodule
+
+(* blackbox *) module sg13g2_IOPadOut16mA (iovdd, iovss, vdd, vss, pad, c2p);
+    inout iovdd;
+    inout iovss;
+    inout vdd;
+    inout vss;
+    inout pad;
+    input c2p;
+endmodule
+
+(* blackbox *) module sg13g2_IOPadOut30mA (iovdd, iovss, vdd, vss, pad, c2p);
+    inout iovdd;
+    inout iovss;
+    inout vdd;
+    inout vss;
+    inout pad;
+    input c2p;
+endmodule
+
+(* blackbox *) module sg13g2_IOPadInOut16mA (iovdd, iovss, vdd, vss, pad, c2p, c2p_en, p2c);
+    inout iovdd;
+    inout iovss;
+    inout vdd;
+    inout vss;
+    inout pad;
+    input c2p;
+    input c2p_en;
+    output p2c;
+endmodule
+
+(* blackbox *) module sg13g2_IOPadInOut30mA (iovdd, iovss, vdd, vss, pad, c2p, c2p_en, p2c);
+    inout iovdd;
+    inout iovss;
+    inout vdd;
+    inout vss;
+    inout pad;
+    input c2p;
+    input c2p_en;
+    output p2c;
+endmodule

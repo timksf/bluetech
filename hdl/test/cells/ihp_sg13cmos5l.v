@@ -107,3 +107,43 @@ endmodule
     input [31:0] B_BIST_DIN;
     input [31:0] B_BIST_BM;
 endmodule
+
+(* blackbox *) module sg13cmos5l_IOPadOut16mA (pad, c2p, vdd, vss, iovdd, iovss);
+    output pad;
+    input c2p;
+    inout vdd;
+    inout vss;
+    inout iovdd;
+    inout iovss;
+endmodule
+
+(* blackbox *) module sg13cmos5l_IOPadOut30mA (pad, c2p, vdd, vss, iovdd, iovss);
+    output pad;
+    input c2p;
+    inout vdd;
+    inout vss;
+    inout iovdd;
+    inout iovss;
+endmodule
+
+(* blackbox *) module sg13cmos5l_IOPadInOut16mA (pad, c2p, p2c, c2p_en, vdd, vss, iovdd, iovss);
+    inout pad;
+    input c2p;
+    output p2c;
+    input c2p_en;
+    inout vdd;
+    inout vss;
+    inout iovdd;
+    inout iovss;
+endmodule
+
+(* blackbox *) module sg13cmos5l_IOPadInOut30mA (pad, c2p, p2c, c2p_en, vdd, vss, iovdd, iovss);
+    inout pad;
+    input c2p;
+    output p2c;
+    input c2p_en;
+    inout vdd;
+    inout vss;
+    inout iovdd;
+    inout iovss;
+endmodule
