@@ -1,6 +1,7 @@
 // generated from the IHP-Open-PDK sg13g2_sram macro list, selects the macro matching AW x DW
 // REN is tied high so a write also returns the written data, *_DLY must be tied high,
 // the bit mask enables all bits and BIST is disabled
+// one flat generate block per size: the macro instance is always <instance>.g_<words>x<bits>.i_ram
 module sram_2p_ihp #(parameter AW = 8, parameter DW = 32) (
     input CLK,
     input A_MEN,
@@ -14,7 +15,56 @@ module sram_2p_ihp #(parameter AW = 8, parameter DW = 32) (
     input [DW-1:0] B_DIN,
     output [DW-1:0] B_DOUT
 );
+    localparam SUPPORTED = (AW == 6 && DW == 22) ||
+        (AW == 6 && DW == 32) ||
+        (AW == 8 && DW == 8) ||
+        (AW == 8 && DW == 16) ||
+        (AW == 8 && DW == 32) ||
+        (AW == 9 && DW == 8) ||
+        (AW == 9 && DW == 16) ||
+        (AW == 9 && DW == 32) ||
+        (AW == 10 && DW == 16) ||
+        (AW == 10 && DW == 32);
+
     generate
+        if (AW == 6 && DW == 22) begin : g_64x22
+            RM_IHPSG13_2P_64x22_c2_bm_bist i_ram (
+                .A_CLK(CLK),
+                .A_MEN(A_MEN),
+                .A_WEN(A_WEN),
+                .A_REN(1'b1),
+                .A_ADDR(A_ADDR),
+                .A_DIN(A_DIN),
+                .A_DLY(1'b1),
+                .A_DOUT(A_DOUT),
+                .A_BM({DW{1'b1}}),
+                .A_BIST_CLK(1'b0),
+                .A_BIST_EN(1'b0),
+                .A_BIST_MEN(1'b0),
+                .A_BIST_WEN(1'b0),
+                .A_BIST_REN(1'b0),
+                .A_BIST_ADDR({AW{1'b0}}),
+                .A_BIST_DIN({DW{1'b0}}),
+                .A_BIST_BM({DW{1'b0}}),
+                .B_CLK(CLK),
+                .B_MEN(B_MEN),
+                .B_WEN(B_WEN),
+                .B_REN(1'b1),
+                .B_ADDR(B_ADDR),
+                .B_DIN(B_DIN),
+                .B_DLY(1'b1),
+                .B_DOUT(B_DOUT),
+                .B_BM({DW{1'b1}}),
+                .B_BIST_CLK(1'b0),
+                .B_BIST_EN(1'b0),
+                .B_BIST_MEN(1'b0),
+                .B_BIST_WEN(1'b0),
+                .B_BIST_REN(1'b0),
+                .B_BIST_ADDR({AW{1'b0}}),
+                .B_BIST_DIN({DW{1'b0}}),
+                .B_BIST_BM({DW{1'b0}})
+            );
+        end
         if (AW == 6 && DW == 32) begin : g_64x32
             RM_IHPSG13_2P_64x32_c2 i_ram (
                 .A_CLK(CLK),
@@ -35,7 +85,7 @@ module sram_2p_ihp #(parameter AW = 8, parameter DW = 32) (
                 .B_DOUT(B_DOUT)
             );
         end
-        else if (AW == 8 && DW == 8) begin : g_256x8
+        if (AW == 8 && DW == 8) begin : g_256x8
             RM_IHPSG13_2P_256x8_c2_bm_bist i_ram (
                 .A_CLK(CLK),
                 .A_MEN(A_MEN),
@@ -73,7 +123,7 @@ module sram_2p_ihp #(parameter AW = 8, parameter DW = 32) (
                 .B_BIST_BM({DW{1'b0}})
             );
         end
-        else if (AW == 8 && DW == 16) begin : g_256x16
+        if (AW == 8 && DW == 16) begin : g_256x16
             RM_IHPSG13_2P_256x16_c2_bm_bist i_ram (
                 .A_CLK(CLK),
                 .A_MEN(A_MEN),
@@ -111,7 +161,7 @@ module sram_2p_ihp #(parameter AW = 8, parameter DW = 32) (
                 .B_BIST_BM({DW{1'b0}})
             );
         end
-        else if (AW == 8 && DW == 32) begin : g_256x32
+        if (AW == 8 && DW == 32) begin : g_256x32
             RM_IHPSG13_2P_256x32_c2_bm_bist i_ram (
                 .A_CLK(CLK),
                 .A_MEN(A_MEN),
@@ -149,7 +199,7 @@ module sram_2p_ihp #(parameter AW = 8, parameter DW = 32) (
                 .B_BIST_BM({DW{1'b0}})
             );
         end
-        else if (AW == 9 && DW == 8) begin : g_512x8
+        if (AW == 9 && DW == 8) begin : g_512x8
             RM_IHPSG13_2P_512x8_c2_bm_bist i_ram (
                 .A_CLK(CLK),
                 .A_MEN(A_MEN),
@@ -187,7 +237,7 @@ module sram_2p_ihp #(parameter AW = 8, parameter DW = 32) (
                 .B_BIST_BM({DW{1'b0}})
             );
         end
-        else if (AW == 9 && DW == 16) begin : g_512x16
+        if (AW == 9 && DW == 16) begin : g_512x16
             RM_IHPSG13_2P_512x16_c2_bm_bist i_ram (
                 .A_CLK(CLK),
                 .A_MEN(A_MEN),
@@ -225,7 +275,7 @@ module sram_2p_ihp #(parameter AW = 8, parameter DW = 32) (
                 .B_BIST_BM({DW{1'b0}})
             );
         end
-        else if (AW == 9 && DW == 32) begin : g_512x32
+        if (AW == 9 && DW == 32) begin : g_512x32
             RM_IHPSG13_2P_512x32_c2_bm_bist i_ram (
                 .A_CLK(CLK),
                 .A_MEN(A_MEN),
@@ -263,7 +313,7 @@ module sram_2p_ihp #(parameter AW = 8, parameter DW = 32) (
                 .B_BIST_BM({DW{1'b0}})
             );
         end
-        else if (AW == 10 && DW == 16) begin : g_1024x16
+        if (AW == 10 && DW == 16) begin : g_1024x16
             RM_IHPSG13_2P_1024x16_c2_bm_bist i_ram (
                 .A_CLK(CLK),
                 .A_MEN(A_MEN),
@@ -301,7 +351,7 @@ module sram_2p_ihp #(parameter AW = 8, parameter DW = 32) (
                 .B_BIST_BM({DW{1'b0}})
             );
         end
-        else if (AW == 10 && DW == 32) begin : g_1024x32
+        if (AW == 10 && DW == 32) begin : g_1024x32
             RM_IHPSG13_2P_1024x32_c2_bm_bist i_ram (
                 .A_CLK(CLK),
                 .A_MEN(A_MEN),
@@ -339,7 +389,7 @@ module sram_2p_ihp #(parameter AW = 8, parameter DW = 32) (
                 .B_BIST_BM({DW{1'b0}})
             );
         end
-        else begin : g_unsupported
+        if (!SUPPORTED) begin : g_unsupported
             sram_2p_ihp_unsupported_size i_unsupported ();
         end
     endgenerate

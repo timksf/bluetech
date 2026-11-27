@@ -3,8 +3,9 @@ package sram_1p;
 import BRAMCore :: *;
 
 //IHP SRAM macros through ihp/rtl/sram_1p_ihp.v, sg13cmos5l uses the sg13g2_sram macros
-//sizes (words x bits): 64x64, 256x8, 256x16, 256x32, 256x48, 256x64, 512x8, 512x16, 512x32, 512x64, 1024x8, 1024x16, 1024x32, 1024x64, 2048x64, 4096x8, 4096x16, 8192x32
+//sizes (words x bits): 64x16, 64x64, 256x8, 256x16, 256x32, 256x48, 256x64, 512x8, 512x16, 512x32, 512x64, 1024x8, 1024x16, 1024x32, 1024x64, 2048x32, 2048x64, 4096x8, 4096x16, 8192x32
 function Bool supported(Integer aw, Integer dw) =
+        (aw == 6 && dw == 16) ||
         (aw == 6 && dw == 64) ||
         (aw == 8 && dw == 8) ||
         (aw == 8 && dw == 16) ||
@@ -19,6 +20,7 @@ function Bool supported(Integer aw, Integer dw) =
         (aw == 10 && dw == 16) ||
         (aw == 10 && dw == 32) ||
         (aw == 10 && dw == 64) ||
+        (aw == 11 && dw == 32) ||
         (aw == 11 && dw == 64) ||
         (aw == 12 && dw == 8) ||
         (aw == 12 && dw == 16) ||
@@ -42,7 +44,7 @@ endmodule
 module sram_1p(BRAM_PORT#(Bit#(aw), Bit#(dw)));
     if(!supported(valueOf(aw), valueOf(dw)))
         errorM("sram_1p: no IHP macro with " + integerToString(2 ** valueOf(aw)) + "x" +
-               integerToString(valueOf(dw)) + ", sizes: 64x64, 256x8, 256x16, 256x32, 256x48, 256x64, 512x8, 512x16, 512x32, 512x64, 1024x8, 1024x16, 1024x32, 1024x64, 2048x64, 4096x8, 4096x16, 8192x32");
+               integerToString(valueOf(dw)) + ", sizes: 64x16, 64x64, 256x8, 256x16, 256x32, 256x48, 256x64, 512x8, 512x16, 512x32, 512x64, 1024x8, 1024x16, 1024x32, 1024x64, 2048x32, 2048x64, 4096x8, 4096x16, 8192x32");
     let i_ram <- sram_1p_raw;
     return i_ram;
 endmodule

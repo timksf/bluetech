@@ -26,12 +26,12 @@
         "*slow*": ["pdk_dir::../ihp-sg13g2/libs.ref/sg13g2_sram/lib/RM_IHPSG13_1P_256x8_c3_bm_bist_slow_1p08V_125C.lib"]
       },
       "instances": {
-        "i_core_i_ram_low_i_ram.genblk1.g_256x8.i_ram": {"location": null, "orientation": null},
-        "i_core_i_ram_high_i_ram.genblk1.g_256x8.i_ram": {"location": null, "orientation": null}
+        "i_core_i_ram_low_i_ram.g_256x8.i_ram": {"location": null, "orientation": null},
+        "i_core_i_ram_high_i_ram.g_256x8.i_ram": {"location": null, "orientation": null}
       }
     }
   },
-  "PDN_MACRO_CONNECTIONS": ["i_core_i_ram_(low|high)_i_ram[.]genblk1[.]g_256x8[.]i_ram VPWR VGND VDD(ARRAY)?! VSS!"],
+  "PDN_MACRO_CONNECTIONS": ["i_core_i_ram_(low|high)_i_ram[.]g_256x8[.]i_ram VPWR VGND VDD(ARRAY)?! VSS!"],
   "PDN_VERTICAL_LAYER": "Metal4",
   "PDN_HWIDTH": 2.2,
   "PDN_HSPACING": 3.42,

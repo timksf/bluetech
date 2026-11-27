@@ -4,8 +4,9 @@ import BRAMCore :: *;
 
 //IHP two port SRAM macros through ihp/rtl/sram_2p_ihp.v, sg13cmos5l uses the sg13g2_sram macros,
 //both ports in the current clock
-//sizes (words x bits): 64x32, 256x8, 256x16, 256x32, 512x8, 512x16, 512x32, 1024x16, 1024x32
+//sizes (words x bits): 64x22, 64x32, 256x8, 256x16, 256x32, 512x8, 512x16, 512x32, 1024x16, 1024x32
 function Bool supported(Integer aw, Integer dw) =
+        (aw == 6 && dw == 22) ||
         (aw == 6 && dw == 32) ||
         (aw == 8 && dw == 8) ||
         (aw == 8 && dw == 16) ||
@@ -43,7 +44,7 @@ endmodule
 module sram_2p(BRAM_DUAL_PORT#(Bit#(aw), Bit#(dw)));
     if(!supported(valueOf(aw), valueOf(dw)))
         errorM("sram_2p: no IHP macro with " + integerToString(2 ** valueOf(aw)) + "x" +
-               integerToString(valueOf(dw)) + ", sizes: 64x32, 256x8, 256x16, 256x32, 512x8, 512x16, 512x32, 1024x16, 1024x32");
+               integerToString(valueOf(dw)) + ", sizes: 64x22, 64x32, 256x8, 256x16, 256x32, 512x8, 512x16, 512x32, 1024x16, 1024x32");
     let i_ram <- sram_2p_raw;
     return i_ram;
 endmodule
