@@ -1,4 +1,4 @@
-// port lists of the ics55_LLSC_H7CR cells used by icsprout55, taken from the icsprout55-pdk Verilog
+// port lists of the ics55_LLSC_H7CR cells used by icsprout/ics55v1, taken from the icsprout55-pdk Verilog
 (* blackbox *) module BUFX1H7R (Y, A);
     output Y;
     input A;

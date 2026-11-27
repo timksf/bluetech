@@ -33,8 +33,8 @@ hdl/src/ihp/sg13g2/                          TechInfo, cells (sg13g2_stdcell, sg
 hdl/src/ihp/sg13g2/primitives/               iopad: in, out, triout, inout pads, 4/16/30 mA
 hdl/src/ihp/sg13cmos5l/                      TechInfo, cells (sg13cmos5l_stdcell, sg13cmos5l_io)
 hdl/src/ihp/sg13cmos5l/primitives/           iopad: in, out, triout, inout pads, 4/16/30 mA
-hdl/src/icsprout55/                          TechInfo, cells (ics55_LLSC_H7CR, RVT)
-hdl/src/icsprout55/primitives/               pbmux: pad with drive, pull, Schmitt and open drain config
+hdl/src/icsprout/ics55v1/                    TechInfo, cells (ics55_LLSC_H7CR, RVT)
+hdl/src/icsprout/ics55v1/primitives/         pbmux: pad with drive, pull, Schmitt and open drain config
 hdl/test/                                    tech_test_top, testbench, cells/<TECH, / as _>.v port stubs
 script/                                      prepare_rtl.py, inout alias expansion for yosys
 ```
@@ -54,7 +54,7 @@ include path/to/bluetech/BlueTech.mk
 | `lattice/ecp5`           | FPGA                    |
 | `ihp/sg13g2`             | ASIC                    |
 | `ihp/sg13cmos5l`         | ASIC                    |
-| `icsprout55`             | ASIC                    |
+| `icsprout/ics55v1`       | ASIC                    |
 
 Valid TECH values are the folders containing `TechInfo.bsv`.
 
@@ -89,7 +89,7 @@ common RTL directory added by `BlueTech.mk`.
 
 ## Cells
 
-| Module                                              | generic                    | xilinx            | lattice/ecp5 | ihp/sg13g2        | ihp/sg13cmos5l    | icsprout55  |
+| Module                                              | generic                    | xilinx            | lattice/ecp5 | ihp/sg13g2        | ihp/sg13cmos5l    | icsprout/ics55v1 |
 |-----------------------------------------------------|----------------------------|-------------------|--------------|-------------------|-------------------|-------------|
 | `buffer(Bit#(n))`                                   | wire                       |                   |              | `buf_1`           | `buf_1`           | `BUFX1H7R`  |
 | `flop(reset_val)`, async reset                      | `mkRegA`                   |                   |              |                   |                   |             |
@@ -114,12 +114,12 @@ common RTL directory added by `BlueTech.mk`.
 - Empty entries use the generic implementation.
 - xilinx `A / B`: series7 / ultrascale_plus.
 - Library prefixes `sg13g2_`, `sg13cmos5l_` and `P65_1233_` are omitted.
-- Pad drivers: 4 mA on ihp, 8 mA on icsprout55; pad supply pins are left unconnected.
+- Pad drivers: 4 mA on ihp, 8 mA on icsprout/ics55v1; pad supply pins are left unconnected.
 - Interfaces are in `CellIfc`; `sram_1p`/`sram_2p` use `BRAM_PORT`/`BRAM_DUAL_PORT` from `BRAMCore`.
 - Timing and port behaviour of each cell are documented in `CellIfc.bsv` and the generic implementation.
 - Cells use default settings. Pads and differential buffers with other settings (drive strength,
   pulls, Schmitt input, open drain, `DIFF_TERM`, `IOSTANDARD`) come from the tech primitives:
-  `iopad` (ihp), `pbmux` (icsprout55), `ibufds`/`obufds`/`iobuf` (xilinx).
+  `iopad` (ihp), `pbmux` (icsprout/ics55v1), `ibufds`/`obufds`/`iobuf` (xilinx).
 - `buffer` is not named `buf`, which bsc reserves as a Verilog keyword. -->
 
 ## Extending
