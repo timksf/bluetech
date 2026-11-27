@@ -3,10 +3,22 @@ package pbmux;
 import DefaultValue :: *;
 import CellIfc :: *;
 
-//P65_1233_PBMUX 3.3 V bidirectional pad of ICsprout_55LLULP1233_IO, configured statically
-//the analog pin A and the supply pins are left unconnected
+/*
+ * P65_1233_PBMUX 3.3 V bidirectional pad of ICsprout_55LLULP1233_IO, configured statically.
+ * 65 x 130 um, VDDIO 2.97-3.63 V. The analog pin A and the supply pins are left unconnected.
+ * Do not load the ss m40c, ff 125c and ff m40c IO Liberty corners: their OE -> PAD tables are broken.
+ */
 
 typedef enum { PBMUX_NoPull, PBMUX_PullUp, PBMUX_PullDown } PBMUX_Pull deriving (Bits, Eq);
+
+//tri-state output pad, pad driven with o while oe is True
+(* always_enabled *)
+interface PBMUX_TriOut_ifc;
+    method Action o(Bit#(1) b);
+    method Action oe(Bool en);
+
+    interface Inout#(Bit#(1)) io;
+endinterface
 
 typedef struct {
     Integer    drive_ma;     //2, 8, 10 or 16
@@ -80,6 +92,29 @@ module pbmux_out#(PBMUX_Config cfg, Bit#(1) d)(ReadOnly#(Bit#(1)));
 
     path(I, PAD);
     schedule _read CF _read;
+endmodule
+
+//tri-state output, input buffer off
+import "BVI" P65_1233_PBMUX =
+module pbmux_triout#(PBMUX_Config cfg)(PBMUX_TriOut_ifc);
+    //no clock pin, the clock only makes the action methods callable
+    default_clock clk();
+    default_reset rst();
+
+    port IE  = 1'b0;
+    port CS  = pbmux_cs(cfg);
+    port OD  = pack(cfg.open_drain);
+    port PU  = pbmux_pu(cfg);
+    port PD  = pbmux_pd(cfg);
+    port DS1 = pbmux_ds(cfg.drive_ma)[1];
+    port DS0 = pbmux_ds(cfg.drive_ma)[0];
+
+    method o(I)   enable((*inhigh*) EN_o);
+    method oe(OE) enable((*inhigh*) EN_oe);
+
+    ifc_inout io(PAD) clocked_by(no_clock) reset_by(no_reset);
+
+    schedule (o, oe) CF (o, oe);
 endmodule
 
 //bidirectional, pad driven with o while oe is True, i is the value seen on the pad
