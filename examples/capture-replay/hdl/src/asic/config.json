@@ -1,0 +1,55 @@
+{
+  "DESIGN_NAME": "mkCaptureReplay",
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20,
+  "SYNTH_ARITH_TREE": false,
+  "VERILOG_FILES": [
+    "dir::mkCaptureReplay.v",
+    "dir::sram_1p_ihp.v",
+    "dir::bit_to_clock.v",
+    "dir::bit_to_reset.v",
+    "dir::clock_to_bit.v"
+  ],
+  "VERILOG_DEFINES": ["BSV_NO_INITIAL_BLOCKS"],
+  "FP_SIZING": "absolute",
+  "DIE_AREA": [0, 0, 800, 640],
+  "CORE_AREA": [200, 197, 600, 441],
+  "FP_DEF_TEMPLATE": "dir::pins.def",
+  "MACRO_PLACEMENT_CFG": "dir::placement.cfg",
+  "MACROS": {
+    "RM_IHPSG13_1P_256x8_c3_bm_bist": {
+      "gds": ["pdk_dir::../ihp-sg13g2/libs.ref/sg13g2_sram/gds/RM_IHPSG13_1P_256x8_c3_bm_bist.gds"],
+      "lef": ["pdk_dir::../ihp-sg13g2/libs.ref/sg13g2_sram/lef/RM_IHPSG13_1P_256x8_c3_bm_bist.lef"],
+      "lib": {
+        "*typ*": ["pdk_dir::../ihp-sg13g2/libs.ref/sg13g2_sram/lib/RM_IHPSG13_1P_256x8_c3_bm_bist_typ_1p20V_25C.lib"],
+        "*fast*": ["pdk_dir::../ihp-sg13g2/libs.ref/sg13g2_sram/lib/RM_IHPSG13_1P_256x8_c3_bm_bist_fast_1p32V_m55C.lib"],
+        "*slow*": ["pdk_dir::../ihp-sg13g2/libs.ref/sg13g2_sram/lib/RM_IHPSG13_1P_256x8_c3_bm_bist_slow_1p08V_125C.lib"]
+      },
+      "instances": {
+        "i_core_i_ram_low_i_ram.g_256x8.i_ram": {"location": null, "orientation": null},
+        "i_core_i_ram_high_i_ram.g_256x8.i_ram": {"location": null, "orientation": null}
+      }
+    }
+  },
+  "PDN_MACRO_CONNECTIONS": ["i_core_i_ram_(low|high)_i_ram[.]g_256x8[.]i_ram VPWR VGND VDD(ARRAY)?! VSS!"],
+  "PDN_VERTICAL_LAYER": "Metal4",
+  "PDN_HWIDTH": 2.2,
+  "PDN_HSPACING": 3.42,
+  "PDN_HPITCH": 22.48,
+  "PDN_HOFFSET": 5.2,
+  "GRT_ADJUSTMENT": 0.15,
+  "DESIGN_REPAIR_BUFFER_INPUT_PORTS": false,
+  "DESIGN_REPAIR_BUFFER_OUTPUT_PORTS": false,
+  "RSZ_DONT_TOUCH_RX": "^(clk|reset_n|request|replay|ready|valid|data_[0-7])$",
+  "RUN_LINTER": false,
+  "RUN_MAGIC_STREAMOUT": false,
+  "RUN_FILL_INSERTION": false,
+  "RUN_IRDROP_REPORT": false,
+  "RUN_SPEF_EXTRACTION": false,
+  "RUN_MCSTA": false,
+  "ERROR_ON_DISCONNECTED_PINS": false,
+  "RUN_ANTENNA_REPAIR": false,
+  "RUN_HEURISTIC_DIODE_INSERTION": false,
+  "KLAYOUT_RENDER_BACKGROUND_COLOR": "black",
+  "KLAYOUT_RENDER_RESOLUTION": 1200
+}
