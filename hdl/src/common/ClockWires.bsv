@@ -77,4 +77,24 @@ module pin_value#(Clock core_clk, Bit#(n) value)(ReadOnly#(Bit#(n)));
     method _read = pins;
 endmodule
 
+/*
+ * The clock of a clock gate cell with its enable as the bsc gate, so rules using state in the gated domain do not
+ * fire while the gate is off, as with mkGatedClock. gate must be the value the cell latches (the registered enable),
+ * the gate of the current clock is ANDed in for nested gates.
+ */
+import "BVI" clock_add_gate =
+module clock_add_gate#(Clock gclk_in, Bool gate)(ClockOut_ifc);
+    default_clock clk(CLK, CLK_GATE);
+    default_reset no_reset;
+
+    input_clock gclk_in(GCLK_IN) = gclk_in;
+    port GATE = gate;
+    output_clock clk_o(GCLK, GATE_OUT);
+    ancestor(clk_o, clk);
+
+    path(GCLK_IN, GCLK);
+    path(GATE, GATE_OUT);
+    path(CLK_GATE, GATE_OUT);
+endmodule
+
 endpackage

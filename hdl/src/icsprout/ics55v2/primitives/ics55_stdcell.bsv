@@ -86,7 +86,7 @@ endmodule
 //latch based integrated clock gate, Q = CK & (E | TE) latched while CK is low, TE (scan) tied low
 import "BVI" `ICS55_ICG =
 module ics55_icg#(Bool gate)(ClockOut_ifc);
-    default_clock clk_i(CK);
+    default_clock clk_i(CK, (*unused*) clk_gate);
     default_reset rst();
 
     port E  = gate;

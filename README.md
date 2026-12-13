@@ -91,6 +91,9 @@ A project makefile sets TECH and includes BlueTech.mk, for example `TECH := xili
 - Interfaces are in `CellIfc`, `sram_1p`/`sram_2p` use `BRAM_PORT`/`BRAM_DUAL_PORT` from `BRAMCore`
 - `regfile` is a `RegFile#(Bit#(aw), Bit#(dw))` for memories below an SRAM macro, on ihp a latch array with a clock
   gate (`lgcp_1`) per word (regfile_latch_ihp.v in the rtl folder of each process), elsewhere `mkRegFileFull`
+- `clk_gate` registers its enable, `set_gate` in cycle n stops or restarts the edges from the end of cycle n + 1. Every
+  technology passes the registered enable to bsc as the gate of the output clock (`clock_add_gate` in `ClockWires`), so
+  rules that use state in the gated domain do not fire while it is off, as with the generic GatedClock
 - Timing and port behavior of each cell are documented in `CellIfc.bsv` and the generic implementation
 - Cells use default settings. Pads and differential buffers with other settings (drive strength,
   pulls, Schmitt input, open drain, `DIFF_TERM`, `IOSTANDARD`) come from the tech primitives

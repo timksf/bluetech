@@ -1,17 +1,20 @@
 package clk_gate;
 
-import dcca :: *;
 import CellIfc :: *;
+import ClockWires :: *;
+import dcca :: *;
 
+//DCCA, enabled after reset, the registered enable is the gate of the output clock
 module clk_gate(ClockGate_ifc);
-    Clock clk_i <- exposeCurrentClock;
-    Reg#(Bool) r_gate <- mkRegA(True);
-    let gated <- dcca_clock_gate(clk_i, r_gate);
+    Clock        clk_i    <- exposeCurrentClock;
+    Reg#(Bool)   rg_gate  <- mkRegA(True);
+    Clock        clk_dcca <- dcca_clock_gate(clk_i, rg_gate);
+    ClockOut_ifc i_gate   <- clock_add_gate(clk_dcca, rg_gate);
 
     method Action set_gate(Bool en);
-        r_gate <= en;
+        rg_gate <= en;
     endmethod
-    interface clk = gated;
+    interface clk = i_gate.clk_o;
 endmodule
 
 endpackage
